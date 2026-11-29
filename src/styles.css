@@ -3472,6 +3472,10 @@ body.resizing-right-panel .sidebar-right {
   transform: translateY(-2px);
 }
 
+.track-row .col-num {
+  margin-top: -6px;
+}
+
 .track-row.playing .col-title {
   color: #fff;
 }
